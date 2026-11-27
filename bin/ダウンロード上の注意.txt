@@ -1,0 +1,16 @@
+imgはフォルダごとlec13フォルダの下に配置しましょう
+lec13/
+ img / d1.gif
+       / d2.gif
+       / d3.gif
+       / d4.gif
+       / d5.gif
+       / d6.gif
+       / Earth.png
+       / milkdrop.png
+WorkD1Base.java
+WorkD2Base.java
+WorkD3Base.java
+WorkD4Base.java
+WorkD5Base.java
+WorkD6Base.java
