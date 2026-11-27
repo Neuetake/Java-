@@ -1,0 +1,5 @@
+.log/
+.settings/
+.vscode/
+bin/
+*.class
